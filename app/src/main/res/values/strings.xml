@@ -1,3 +1,76 @@
 <resources>
     <string name="app_name">Jarvis</string>
+
+    <!-- Navigation -->
+    <string name="nav_core">Core</string>
+    <string name="nav_vision">Vision</string>
+    <string name="nav_actions">Actions</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Core Screen -->
+    <string name="core_subtitle">Personal Assistant</string>
+    <string name="core_input_hint">Ask Jarvis or say a command…</string>
+    <string name="core_send_desc">Send message</string>
+    <string name="core_mic_desc">Toggle voice input</string>
+    <string name="core_stop_tts_desc">Stop speaking</string>
+    <string name="core_status_listening">Listening</string>
+    <string name="core_status_speaking">Speaking</string>
+    <string name="core_status_thinking">Thinking</string>
+    <string name="core_status_ready">Ready</string>
+    <string name="core_empty_title">Hello, I\'m Jarvis</string>
+    <string name="core_empty_tip">Tap the mic to speak, type below, or scan your mood in Vision so I can tailor how I support you.</string>
+    <string name="core_voice_unavailable">Voice recognition isn\'t available on this device. You can type below anytime.</string>
+    <string name="core_mic_permission_needed">Microphone permission is required for voice commands.</string>
+    <string name="core_error_retry">Retry</string>
+
+    <!-- Vision Screen -->
+    <string name="vision_title">Mood Vision</string>
+    <string name="vision_subtitle">CameraX expression scan feeds live context to Jarvis</string>
+    <string name="vision_grant_camera">Enable Camera</string>
+    <string name="vision_permission_title">Camera Access</string>
+    <string name="vision_permission_body">Grant camera permission to scan facial expression cues on demand, or pick your current mood manually below.</string>
+    <string name="vision_scan_mood">Scan Mood</string>
+    <string name="vision_scanning">Analyzing…</string>
+    <string name="vision_flip_camera">Flip Camera</string>
+    <string name="vision_manual_override">Quick Mood Context</string>
+    <string name="vision_privacy_note">Frames are analyzed only when you tap Scan Mood and are never saved to storage.</string>
+
+    <!-- Actions Screen -->
+    <string name="actions_title">Intent Broker</string>
+    <string name="actions_subtitle">Tiered safety checks for system and financial intents</string>
+    <string name="actions_tier_standard">TIER 1 · STANDARD</string>
+    <string name="actions_tier_protected">TIER 2 · PIN REQUIRED</string>
+    <string name="actions_audit_title">Execution Audit Log</string>
+    <string name="actions_audit_empty">No actions dispatched yet. Executed intents and verification outcomes appear here.</string>
+    <string name="actions_pin_required_banner">Set a 4-digit security PIN before running protected actions.</string>
+    <string name="actions_set_pin_now">Set PIN</string>
+
+    <!-- PIN & Verification Protocol -->
+    <string name="verify_title">Security Verification</string>
+    <string name="verify_step_1_label">Step 1 of 2 · Verbal Confirmation</string>
+    <string name="verify_step_2_label">Step 2 of 2 · Enter 4-Digit PIN</string>
+    <string name="verify_confirm_proceed">Yes, Proceed</string>
+    <string name="verify_cancel">Cancel</string>
+    <string name="verify_wrong_pin">Incorrect PIN. Please try again.</string>
+    <string name="verify_pin_locked">Too many incorrect attempts. Try again in %1$ds.</string>
+    <string name="verify_execute">Verify &amp; Launch</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">System &amp; Settings</string>
+    <string name="settings_voice_section">Voice &amp; Audio</string>
+    <string name="settings_auto_speak">Auto-Speak Replies</string>
+    <string name="settings_auto_speak_desc">Read Jarvis responses aloud via Android TTS</string>
+    <string name="settings_mood_context">Inject Mood Context</string>
+    <string name="settings_mood_context_desc">Share active mood cue with the AI persona</string>
+    <string name="settings_speech_rate">Speech Rate</string>
+    <string name="settings_speech_pitch">Voice Pitch</string>
+    <string name="settings_test_voice">Test Voice</string>
+    <string name="settings_security_section">Security &amp; Privacy</string>
+    <string name="settings_manage_pin">Security PIN</string>
+    <string name="settings_theme_dark">Dark Orbital Theme</string>
+    <string name="settings_data_section">Local Memory</string>
+    <string name="settings_clear_chat">Clear Chat History</string>
+    <string name="settings_clear_audit">Clear Audit Log</string>
+    <string name="settings_blueprint">Architecture Blueprint</string>
+    <string name="settings_blueprint_desc">Module layout, Gradle setup, and security protocol</string>
 </resources>
