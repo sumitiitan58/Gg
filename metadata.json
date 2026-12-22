@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Personal AI assistant with voice, mood-aware camera context, empathetic chat, and a PIN-verified Android intent broker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
